@@ -1,0 +1,11 @@
+name: FrostTag
+version: 1.0.0
+main: ru.frosttag.FrostTagPlugin
+api-version: '1.21'
+commands:
+  frosttag:
+    description: Выдать Ледяную бирку
+    permission: frosttag.give
+permissions:
+  frosttag.give:
+    default: op
